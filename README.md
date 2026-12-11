@@ -61,17 +61,30 @@ python3 -m http.server 8000
 # then open http://localhost:8000
 ```
 
-## Deploy (Netlify)
-
-**Drag and drop:** drag this folder onto the Netlify dashboard.
+## Deploy (Cloudflare Pages)
 
 **From GitHub (recommended):**
 1. Push this repo to GitHub.
-2. In Netlify, choose **Add new project → Import an existing project** and pick this repo.
-3. Leave the build command empty and set the publish directory to `/` (the repo root).
-4. Every push to `main` redeploys the site automatically.
+2. In the Cloudflare dashboard, go to **Workers & Pages → Create → Pages → Connect to Git** and pick this repo.
+3. Use these build settings:
 
-**Custom domain:** in Netlify, go to **Domain management → Add a domain**, enter `thelittlebookhouse.co`, and add the DNS records Netlify shows at your domain registrar. HTTPS is set up automatically.
+   | Setting | Value |
+   |---|---|
+   | Production branch | `main` |
+   | Framework preset | None |
+   | Build command | `exit 0` (or leave blank) |
+   | Build output directory | leave blank (the repo root) |
+
+4. Select **Save and Deploy**. The site goes live at `<project-name>.pages.dev`.
+5. Every push to `main` redeploys the site automatically, and pull requests get their own preview links.
+
+**Without GitHub:** in **Workers & Pages → Create → Pages**, choose **Upload assets** and drag in this folder.
+
+**Custom domain:** open the Pages project, go to **Custom domains → Set up a custom domain** and enter `thelittlebookhouse.co`.
+- If the domain's DNS is already on Cloudflare, the record is added for you.
+- If not, either move the domain's nameservers to Cloudflare (recommended) or add the CNAME record Cloudflare shows at your domain registrar.
+
+HTTPS is set up automatically. Add `www.thelittlebookhouse.co` the same way if you want both addresses to work.
 
 ## Turn on payments (Razorpay)
 
