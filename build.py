@@ -284,7 +284,7 @@ home = f'''<style>
 <div class="tx"><h3>Future Kids</h3><p class="muted"><b>Ages 4&ndash;10.</b> A colouring book full of robots, rockets and kind young inventors. Download the printable PDF and print your favourite pages as many times as you like.</p>
 <div class="row"><a class="btn primary" href="future-kids.html">{DL} PDF &middot; &#8377;299</a><a href="{AMAZON}" style="font-weight:800">Paperback on Amazon</a></div></div></article>
 <article class="bk"><div class="im"><img src="img/bajrangbali-cover.jpg" alt="Bajrangbali's Lovely Lessons colouring book cover: Hanuman ji reads with a little boy" style="object-position:70% 30%" loading="lazy"><span class="tag now">New</span></div>
-<div class="tx"><h3>Bajrangbali&rsquo;s Lovely Lessons</h3><p class="muted"><b>Ages 7&ndash;15.</b> A devotional colouring book: 43 big colouring pages, one for every verse of Tulsidas ji&rsquo;s prayer to Hanuman ji, with the verse in easy Hinglish to say aloud.</p>
+<div class="tx"><h3>Bajrangbali&rsquo;s Lovely Lessons</h3><p class="muted"><b>Ages 4&ndash;12.</b> A devotional colouring book: 43 big colouring pages, one for every verse of Tulsidas ji&rsquo;s prayer to Hanuman ji, with the verse in easy Hinglish to say aloud.</p>
 <div class="row"><a class="btn primary" href="bajrangbalis-lovely-lessons.html">{DL} PDF &middot; &#8377;299</a><span style="font-weight:800;color:var(--soft)">Paperback coming soon</span></div></div></article>
 <article class="bk"><div class="im"><img src="img/gita.jpg" alt="Krishna teaching Arjuna on the chariot at Kurukshetra" style="object-position:center 30%" loading="lazy"><span class="tag">Coming soon</span></div>
 <div class="tx"><h3>Teachings of the Gita for Kids</h3><p class="muted"><b>For kids up to 15.</b> Timeless lessons from the Bhagavad Gita, told through pictures and simple words to read together.</p>
@@ -473,7 +473,7 @@ hrep(hc[hc.index('<div class="thumbs">'):hc.index('</div></div>', hc.index('<div
      '<button type="button" aria-pressed="true" data-src="img/bajrangbali-cover.jpg" data-alt="Bajrangbali&rsquo;s Lovely Lessons book cover"><img src="img/bajrangbali-cover.jpg" alt="Show the cover"></button>'
      '<button type="button" aria-pressed="false" data-src="img/bajrangbali-page-20.jpg" data-alt="Colouring page: little Hanuman leaps towards the sun"><img src="img/bajrangbali-page-20.jpg" alt="Show the colouring page of little Hanuman and the sun"></button>'
      '<button type="button" aria-pressed="false" data-src="img/bajrangbali-page-43.jpg" data-alt="Colouring page: Shri Ram, Lakshman and Sita ji with Hanuman ji inside a heart"><img src="img/bajrangbali-page-43.jpg" alt="Show the closing colouring page"></button>')
-hrep('Printable colouring book &middot; Ages 4&ndash;10', 'Devotional colouring book &middot; Ages 7&ndash;15')
+hrep('Printable colouring book &middot; Ages 4&ndash;10', 'Devotional colouring book &middot; Ages 4&ndash;12')
 hrep('<h1>Future Kids</h1>', '<h1>Bajrangbali&rsquo;s Lovely Lessons</h1>')
 hrep('Colour the World of Tomorrow</p>', 'A Colouring Book for Kids</p>')
 hrep('Robots, rockets, kind young inventors and cities of the future: 41 detailed colouring pages plus a &ldquo;This book belongs to&rdquo; page, in an A4 PDF ready to print at home.',
@@ -489,12 +489,12 @@ hrep('Sold &amp; shipped by Amazon</span>', 'Coming soon on Amazon</span>')
 hrep('<details><summary>What paper size is it?</summary><p>A4, the standard size for home printers and print shops in India. Black-and-white printing is all you need.</p></details>',
      '<details><summary>What paper size is it?</summary><p>Landscape pages that print on A4 at home or at any print shop (choose &ldquo;Fit to page&rdquo;). Black-and-white printing is all you need for the colouring pages.</p></details>')
 hrep('<details><summary>Which age is it for?</summary><p>Ages 4 to 10. Younger kids enjoy the big shapes; older kids love filling in the details.</p></details>',
-     '<details><summary>Which age is it for?</summary><p>Ages 7 to 15. Kids can read the Hinglish verse on their own while they colour; younger ones enjoy saying it aloud with a grown-up.</p></details>'
+     '<details><summary>Which age is it for?</summary><p>Ages 4 to 12. Younger kids colour the pictures while a grown-up reads the verse with them; older kids can read the Hinglish verse on their own.</p></details>'
      '<details><summary>Does it include meanings of the verses?</summary><p>This is a colouring book, so each spread has a picture to colour and the verse in easy Hinglish to say aloud. The pictures show what each verse is about.</p></details>')
 hc = hc.replace('<style>', '<style>\n.thumbs.hc img{{aspect-ratio:4/3}}', 1) if False else hc.replace('.thumbs img{aspect-ratio:3/4;', '.thumbs img{aspect-ratio:3/4;', 1)
 hc = hc.replace('</style>', '.thumbs.hc img{aspect-ratio:4/3;object-fit:contain;background:#fff}\n</style>', 1)
-page('bajrangbalis-lovely-lessons.html', 'Bajrangbali’s Lovely Lessons: a colouring book for kids', 'Bajrangbali’s Lovely Lessons: a devotional colouring book for ages 7 to 15. 43 colouring pages with every verse in easy Hinglish. Printable PDF, ₹299 instant download.',
-     'Product page for Bajrangbali&#39;s Lovely Lessons, a devotional colouring book for ages 7 to 15. Shoppers browse the cover and sample colouring pages, buy the printable PDF for 299 rupees, see that the paperback is coming soon, and read answers to common questions.',
+page('bajrangbalis-lovely-lessons.html', 'Bajrangbali’s Lovely Lessons: a colouring book for kids', 'Bajrangbali’s Lovely Lessons: a devotional colouring book for ages 4 to 12. 43 colouring pages with every verse in easy Hinglish. Printable PDF, ₹299 instant download.',
+     'Product page for Bajrangbali&#39;s Lovely Lessons, a devotional colouring book for ages 4 to 12. Shoppers browse the cover and sample colouring pages, buy the printable PDF for 299 rupees, see that the paperback is coming soon, and read answers to common questions.',
      hc, prod_script.replace('Paperback <small>price on Amazon</small>', 'Paperback <small>coming soon</small>'))
 
 # ---------------- POLICY PAGES ----------------
