@@ -182,3 +182,6 @@ The header and footer are repeated on every page, so a change to the menu or foo
 © 2026 Nayonika Nathan. All rights reserved.
 
 All book content, artwork, images and the logo are the property of the author. They may not be copied, reused or redistributed without permission. The website code is provided for running this site only.
+
+
+----
