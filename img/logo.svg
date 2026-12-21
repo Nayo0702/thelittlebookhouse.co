@@ -1,0 +1,18 @@
+<svg viewBox="0 0 200 200" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Little Book House mark: a house with an open-book roof and a crayon chimney">
+<rect x="136" y="30" width="18" height="44" rx="3" fill="#7C5CE6"/>
+<rect x="136" y="40" width="18" height="10" fill="#9B82F0"/>
+<path d="M136 30 L145 14 L154 30 Z" fill="#7C5CE6"/>
+<path d="M100 26 L10 96 Q56 86 100 104 Q144 86 190 96 Z" fill="#EF5B3C"/>
+<path d="M100 36 L24 92 Q60 84 100 96 Z" fill="#FFF7EA"/>
+<path d="M100 36 L176 92 Q140 84 100 96 Z" fill="#FFF1DC"/>
+<path d="M100 36 L100 96" stroke="#E8D6BC" stroke-width="3"/>
+<path d="M44 80 L84 52 M54 84 L88 60 M64 87 L92 68" stroke="#E8D6BC" stroke-width="3" stroke-linecap="round"/>
+<path d="M156 80 L116 52 M146 84 L112 60 M136 87 L108 68" stroke="#F0DCC0" stroke-width="3" stroke-linecap="round"/>
+<path d="M40 104 Q70 96 100 110 Q130 96 160 104 L160 176 Q160 184 152 184 L48 184 Q40 184 40 176 Z" fill="#FFC23D"/>
+<path d="M84 184 L84 150 Q84 132 100 132 Q116 132 116 150 L116 184 Z" fill="#22A699"/>
+<circle cx="109" cy="160" r="3.5" fill="#FFF7EA"/>
+<circle cx="62" cy="140" r="13" fill="#1D2B64"/>
+<path d="M62 132 L64.4 137.6 L70 138.2 L65.8 142 L67 147.6 L62 144.6 L57 147.6 L58.2 142 L54 138.2 L59.6 137.6 Z" fill="#FFC23D"/>
+<rect x="128" y="128" width="22" height="22" rx="5" fill="#1D2B64"/>
+<path d="M139 128 L139 150 M128 139 L150 139" stroke="#FFC23D" stroke-width="3"/>
+</svg>
